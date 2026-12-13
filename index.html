@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Omar Sawalha — AI and Data Science MSc student, computer engineering graduate and published researcher. Selected projects in computer vision and retrieval-augmented generation.">
+<meta name="theme-color" content="#111923">
+<title>Omar Sawalha | AI &amp; Engineering</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav wrap"><a class="brand" href="#top" aria-label="Omar Sawalha home">OS<span>.</span></a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#research">Research</a><a href="#about">About</a><a href="https://github.com/OmarHuSaw">GitHub ↗</a></nav></header>
+<main id="main" class="wrap">
+<section class="hero" id="top">
+<div class="eyebrow"><span class="dot"></span> ISTANBUL, TÜRKİYE &nbsp; / &nbsp; AI &amp; DATA SCIENCE</div>
+<h1>Omar Sawalha<span>.</span></h1>
+<p class="lead">Computer engineering graduate.<br>AI researcher and aspiring AI engineer.</p>
+<p class="intro">I explore how machine learning, deep learning and probabilistic models can support reliable decisions in real-world engineering systems.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work <span>↓</span></a><a class="btn" href="https://github.com/OmarHuSaw">GitHub profile ↗</a></div>
+<div class="hero-foot"><span>MSc AI &amp; Data Science · In progress</span><span>Peer-reviewed research · Wiley</span></div>
+</section>
+<section id="projects" class="section">
+<div class="section-heading"><div class="eyebrow">01 / SELECTED WORK</div><h2>Applied AI projects</h2><p>Implementation, comparative evaluation and interactive demonstrations.</p></div>
+<article class="project">
+<div class="project-copy"><div class="eyebrow">COMPUTER VISION / INDUSTRIAL AI</div><h3>IndustrialVision AI</h3><p>Hybrid visual inspection using ResNet-18 transfer learning and a PatchCore-inspired patch-memory model. The prototype compares defect classification, unseen-defect detection, spatial anomaly localization and selective inspection under simulated image degradation.</p>
+<div class="metrics"><div><strong>0.9949</strong><small>Image AUROC</small></div><div><strong>0.9778</strong><small>Pixel AUROC</small></div><div><strong>87%</strong><small>Unseen scratch recall</small></div></div>
+<p class="note">Custom held-out MVTec AD metal nut test: 75 images. Results are benchmark-specific, not production validation.</p>
+<div class="tags"><span>PyTorch</span><span>ResNet-18</span><span>Grad-CAM</span><span>Streamlit</span></div>
+<a class="textlink" href="https://github.com/OmarHuSaw/IndustrialVision-AI">Source code, methodology and results ↗</a></div>
+<figure><a href="https://github.com/OmarHuSaw/IndustrialVision-AI/blob/main/results/localization.png"><img src="https://raw.githubusercontent.com/OmarHuSaw/IndustrialVision-AI/main/results/localization.png" alt="IndustrialVision experimental figure comparing metal nut images, ground truth masks, Grad-CAM and patch-memory anomaly heatmaps" loading="lazy"></a><figcaption>Actual localization experiment. Source images and masks: MVTec Software GmbH, MVTec AD; adapted with heatmaps, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</figcaption></figure>
+</article>
+<article class="project">
+<div class="project-copy"><div class="eyebrow">LLM ENGINEERING / INFORMATION RETRIEVAL</div><h3>ResearchLens AI</h3><p>Evidence-based document intelligence using MiniLM embeddings, FAISS, BM25, reciprocal rank fusion and Qwen2.5-3B-Instruct. Compares four retrieval methods, two generator sizes and citation-index and abstention behavior.</p>
+<div class="metrics"><div><strong>433</strong><small>Indexed chunks</small></div><div><strong>96.43%</strong><small>Hybrid document coverage@5</small></div><div><strong>4/6</strong><small>Fresh answerable questions with valid citation indices</small></div></div>
+<p class="note">Four-paper, small document-level benchmark. Citation-index validity is not factual accuracy. Generation tested in Colab; local dashboard indexing verified.</p>
+<div class="tags"><span>Transformers</span><span>RAG</span><span>FAISS</span><span>BM25</span><span>Qwen</span></div>
+<a class="textlink" href="https://github.com/OmarHuSaw/ResearchLens-AI">Source code, methodology and results ↗</a></div>
+<figure class="chart"><a href="https://github.com/OmarHuSaw/ResearchLens-AI/blob/main/results/retrieval_comparison.png"><img src="https://raw.githubusercontent.com/OmarHuSaw/ResearchLens-AI/main/results/retrieval_comparison.png" alt="ResearchLens document-level retrieval benchmark comparing BM25, dense, hybrid and reranked search" loading="lazy"></a><figcaption>Actual retrieval benchmark comparing four search strategies.</figcaption></figure>
+</article>
+<p class="note provenance">Project implementation and packaging were AI-assisted; benchmark experiments were executed in Colab. See repository documentation for reproducibility, limitations and attribution.</p>
+</section>
+<section class="section" id="research"><div class="eyebrow">02 / RESEARCH</div><h2>Published research</h2><article class="publication"><div class="pubmeta">JOURNAL ARTICLE <span>2026</span></div><h3>When Do Hard Process Constraints Help Bayesian Fault Diagnosis? A Controlled Study of Hydraulic Condition Monitoring.</h3><p>Omar Sawalha &amp; Ali Okatan</p><p><em>Quality and Reliability Engineering International</em> · Wiley</p><p>A controlled investigation of process-informed structural constraints in Bayesian fault diagnosis.</p><a class="textlink" href="https://doi.org/10.1002/qre.70495">Read publication ↗</a></article></section>
+<section class="section" id="about"><div class="eyebrow">03 / BACKGROUND</div><h2>Education &amp; technical interests</h2><div class="about-grid"><div><h3>Education</h3><div class="degree"><strong>MSc, Artificial Intelligence and Data Science</strong><p>Istanbul Aydın University · In progress</p></div><div class="degree"><strong>BSc, Computer Engineering</strong><p>Istanbul Aydın University · 2025</p></div></div><div><h3>Tools &amp; methods</h3><dl><dt>Programming &amp; data</dt><dd>Python, SQL, pandas, NumPy</dd><dt>Deep learning &amp; applied AI</dt><dd>PyTorch, TensorFlow, scikit-learn, CNNs, transfer learning</dd><dt>Language model applications</dt><dd>Transformers, RAG, semantic search, retrieval evaluation</dd><dt>Research &amp; modeling</dt><dd>Bayesian networks, statistical modeling, reliability analysis</dd></dl></div></div></section>
+<section class="section contact" id="contact"><div class="eyebrow">04 / CONNECT</div><h2>Open to opportunities.</h2><p>Interested in internships and early-career opportunities in applied AI, machine learning and data science.</p><a class="btn primary" href="https://github.com/OmarHuSaw">Connect on GitHub ↗</a></section>
+</main><footer class="wrap footer"><span>© 2026 Omar Sawalha</span><a href="#top">Back to top ↑</a></footer></body></html>
